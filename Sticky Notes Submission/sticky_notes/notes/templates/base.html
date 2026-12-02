@@ -1,0 +1,67 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+
+        {% block title %}Sticky Notes{% endblock %}
+
+    </title>
+
+    <!-- Links the CSS stylesheet -->
+
+    <link rel="stylesheet"
+
+          href="{% static 'notes/styles.css' %}">
+
+</head>
+
+<body>
+
+    <!-- Main heading and navigation -->
+
+    <header>
+
+        <h1>Sticky Notes</h1>
+
+        <p>A place for my everyday reminders</p>
+
+        <nav>
+
+            <a href="{% url 'note_list' %}">Home</a>
+
+            <a href="{% url 'note_create' %}">New Note</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Content of each page -->
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+    <footer>
+
+        <p>My Sticky Notes</p>
+
+    </footer>
+
+</body>
+
+</html>

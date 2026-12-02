@@ -1,0 +1,174 @@
+/* Sets the overall appearance of the website */
+body {
+    font-family: Arial, sans-serif;
+    background-color: floralwhite;
+    color: #333333;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Styles the header */
+header {
+    background-color: beige;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Styles the navigation links */
+nav a {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* Sets the width of the main content */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    flex: 1;
+}
+
+/* Aligns the heading and new note button */
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Arranges the sticky notes */
+.notes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Styles each sticky note */
+.sticky-note {
+    background-color: #fff1ae;
+    width: 260px;
+    max-width: 100%;
+    min-height: 150px;
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 2px 3px 5px lightgray;
+    overflow-wrap: anywhere;
+}
+
+/* Alternates the colours of the notes */
+.sticky-note:nth-child(3n+2) {
+    background-color: #f9dce1;
+}
+
+.sticky-note:nth-child(3n) {
+    background-color: #dce9ce;
+}
+
+.sticky-note h3 {
+    margin-top: 0;
+}
+
+/* Styles the creation date */
+.date {
+    font-size: 13px;
+    color: dimgray;
+}
+
+/* Styles the individual note page */
+.detail {
+    background-color: #fff1ae;
+    padding: 25px;
+    max-width: 600px;
+    box-shadow: 2px 3px 5px lightgray;
+    overflow-wrap: anywhere;
+}
+
+/* Preserves line breaks in the note */
+.content {
+    white-space: pre-wrap;
+    line-height: 1.5;
+}
+
+/* Styles the form container */
+.form-box {
+    background-color: white;
+    padding: 25px;
+    max-width: 600px;
+    border: 1px solid lightgray;
+}
+
+/* Styles the form labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Styles the input fields */
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Styles the buttons */
+.button {
+    display: inline-block;
+    background-color: #8b7355;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #654b32;
+}
+
+/* Styles the delete button */
+.delete {
+    background-color: indianred;
+}
+
+.delete:hover {
+    background-color: darkred;
+}
+
+/* Styles the links */
+a {
+    color: #654b32;
+}
+
+form a {
+    margin-left: 10px;
+}
+
+/* Displays form errors */
+.errorlist {
+    color: darkred;
+}
+
+/* Styles the footer */
+footer {
+    background-color: beige;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}

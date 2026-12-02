@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}{{ note.title }}{% endblock %}
+
+{% block content %}
+
+<!-- Displays the selected note -->
+
+<article class="detail">
+
+    <h2>{{ note.title }}</h2>
+
+    <p class="content">{{ note.content }}</p>
+
+    <p class="date">
+
+        Created: {{ note.created_at|date:"d M Y, H:i" }}
+
+    </p>
+
+    <a class="button"
+
+       href="{% url 'note_update' pk=note.pk %}">
+
+        Edit
+
+    </a>
+
+    <a class="button delete"
+
+       href="{% url 'note_delete' pk=note.pk %}">
+
+        Delete
+
+    </a>
+
+</article>
+
+<p>
+
+    <a href="{% url 'note_list' %}">Back to notes</a>
+
+</p>
+
+{% endblock %}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}My Notes{% endblock %}
+
+{% block content %}
+
+<div class="heading">
+
+    <h2>My Notes</h2>
+
+    <a class="button" href="{% url 'note_create' %}">
+
+        + New Note
+
+    </a>
+
+</div>
+
+<!-- Displays all saved notes -->
+
+<section class="notes">
+
+    {% for note in notes %}
+
+        <article class="sticky-note">
+
+            <h3>{{ note.title }}</h3>
+
+            <p>{{ note.content|truncatewords:25 }}</p>
+
+            <p class="date">
+
+                {{ note.created_at|date:"d M Y" }}
+
+            </p>
+
+            <a href="{% url 'note_detail' pk=note.pk %}">
+
+                View note
+
+            </a>
+
+        </article>
+
+    {% empty %}
+
+        <p>You have no notes yet.</p>
+
+    {% endfor %}
+
+</section>
+
+{% endblock %}
